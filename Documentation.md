@@ -34,9 +34,17 @@ and Runtime errors are shown in red with a full stack trace for debugging.
 
 ## Buttons
 
-* There are buttons for clearing the input and output areas.
-* There are also buttons for loading an external python file as well as saving the current editor contents.
-* There is a button to execute the current editor contents as well as a shortcut `Ctrl+Enter` (`Command+Enter` on mac).
+### Output
+
+* **Clear** - Clear the contents of the output browser.
+* **Echo** - Toggle echoing the executed commands in the output browser.
+
+### Input
+
+* **Clear** - Clear the contents of the editor.
+* **Open** - Open a file in the editor.
+* **Save** - Save the current contents of the editor to a file.
+* **Execute** - Execute the contents of the editor
 
 <img src='images/buttons.png' class='drop-shadow' width="700px">
 
