@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v0.0.3
+**2016-Jul-13**
+
+Bug fixes, tabs, external resources, and more
+
 # v0.0.2
 **2016-Jun-29**
 
@@ -12,4 +17,6 @@ bug fixes, tabs, external resources, and more
 # v0.0.1
 
 Initial release
+
+
 
