@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.0.2
+**2017-Feb-07**
+
+Do not use native file dialogs. Fixes issues in photoshopcc engine
+
 # v1.0.1
 **2017-Feb-07**
 
@@ -27,6 +32,8 @@ bug fixes, tabs, external resources, and more
 # v0.0.1
 
 Initial release
+
+
 
 
 
