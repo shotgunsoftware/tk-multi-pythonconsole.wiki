@@ -1,11 +1,16 @@
-
-<center>
-![Shotgun Python Console](images/python_console.png)
-</center>
-
 This is a python console panel for use in DCCs with access to a python
 interpreter that have limited or no support for interacting with said
 interpreter.
+
+<center>
+![Shotgun Python Console](images/python_console.png)
+Python Console in Photoshop CC 2017
+</center>
+<br><br>
+<center>
+![Shotgun Python Console](images/console_flame.png)
+Python Console in Flame
+</center>
 
 ## Panel
 
