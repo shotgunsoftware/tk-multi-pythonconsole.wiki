@@ -2,21 +2,18 @@ This is a python console panel for use in DCCs with access to a python
 interpreter that have limited or no support for interacting with said
 interpreter.
 
-<center>
 ![Shotgun Python Console](images/python_console.png)
+<br>
 Python Console in Photoshop CC 2017
-</center>
-<br><br>
-<center>
+<br>
+<br>
 ![Shotgun Python Console](images/console_flame.png)
+<br>
 Python Console in Flame
-</center>
 
 ## Panel
 
-<center>
 ![The console docked in Maya](images/docked.png)
-</center>
 
 Once installed, the console is registered as a panel in the DCC and is
 available in the Shotgun menu. In apps that support embedded Toolkit panels
@@ -26,9 +23,7 @@ console will simply be shown as a regular Toolkit dialog.
 
 ## Tabs
 
-<center>
 ![Tabs](images/tabs.png)
-</center>
 
 The python console displays one or more tabs, each containing an editor and an
 output window. New tabs can be created by clicking the `+` button in the bottom
@@ -39,9 +34,7 @@ tabs is saved when the DCC is closed and restored on the next launch.
 
 ### Editor
 
-<center>
 ![Editor](images/input.png)
-</center>
 
 The console has an input area for editing python. The editor includes line
 numbers, highlights the cursor's current line, and does some basic syntax
@@ -50,9 +43,7 @@ integrated look and feel.
 
 ### Output
 
-<center>
 ![Output](images/output.png)
-</center>
 
 The output area displays the results of the executed python. Echoing the source
 python commands is turned on by default and is differentiated in the output by
@@ -62,9 +53,7 @@ with a full stack trace for debugging.
 
 ## Buttons
 
-<center>
 ![Buttons](images/buttons.png)
-</center>
 
 ### Output
 
@@ -81,9 +70,7 @@ with a full stack trace for debugging.
 
 ## Globals
 
-<center>
 ![Globals](images/globals.png)
-</center>
 
 Some Shotgun/Toolkit globals are pre-defined in the console, similar to what is
 available in the [Shotgun Engine for the shell](https://support.shotgunsoftware.com/entries/95441287).
@@ -103,16 +90,14 @@ to the console. An example implementation is provided that loads gists from
 github for a list of predefined users. The actions returned by the hook are
 shown in the popup menu displayed when the **Open** button is pressed and held.
 
-<center>
 ![External sources](images/external_sources.png)
-</center>
 
 ## Hotkeys
 
-* Execute selected with `Ctrl+Enter`
-* Create a new tab with `Ctrl+T`
-* Navigate tabs with `Ctrl+[` or `Ctrl+]`
-* Resize input/output font via `Ctrl` + mouse wheel
+* Execute selected with `Ctrl + Enter`
+* Create a new tab with `Ctrl + T`
+* Navigate tabs with `Ctrl + Shift + [` or `Ctrl + Shift + ]`
+* Resize input/output font via `Ctrl + Wheel`
 
 **NOTE:** These hotkeys may not be available in all DCCs.
 
