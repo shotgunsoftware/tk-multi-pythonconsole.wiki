@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.1.0
+**2017-May-16**
+
+Moves the python console menu item from the main menu to the context menu.
+
 # v1.0.9
 **2017-Mar-15**
 
@@ -66,6 +71,8 @@ bug fixes, tabs, external resources, and more
 # v0.0.1
 
 Initial release
+
+
 
 
 
