@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.1.1
+**2017-Aug-18**
+
+Changes to allow the app to run independently of toolkit
+
 # v1.1.0
 **2017-May-16**
 
@@ -71,6 +76,8 @@ bug fixes, tabs, external resources, and more
 # v0.0.1
 
 Initial release
+
+
 
 
 
