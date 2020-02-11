@@ -4,6 +4,15 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.2.0
+**2020-Feb-11**
+
+Python 3 support
+
+*Details:*
+- It now works in Python 3. As a result, the required core has been bumped to `v0.19.1` and it now requires Shotgun utils v5 up from v4.
+- Small bug fix for situations where the open file button would throw an error.
+
 # v1.1.2
 **2018-Mar-14**
 
