@@ -12,6 +12,7 @@ Python 3 support
 *Details:*
 - It now works in Python 3. As a result, the required core has been bumped to `v0.19.1` and it now requires Shotgun utils v5 up from v4.
 - Small bug fix for situations where the open file button would throw an error.
+- Using the python console standalone, (without `sgtk` being present,) is still supported but it is recommended that you install the module `six` so that it can better handle strings.
 
 # v1.1.2
 **2018-Mar-14**
