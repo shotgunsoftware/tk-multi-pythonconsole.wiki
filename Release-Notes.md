@@ -4,6 +4,16 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.2.1
+**2020-Feb-13**
+
+Fixes a bug with the global scope of executed code.
+
+*Details:*
+
+Fixes a bug where methods run in the Python console could not access the global scoped variables.
+For example, importing a module and then using it within a method would throw a `NameError` before the fix.
+
 # v1.2.0
 **2020-Feb-11**
 
