@@ -12,7 +12,7 @@ Fixes a bug with the global scope of executed code.
 *Details:*
 
 Fixes a bug where methods run in the Python console could not access the global scoped variables.
-For example, importing a module and then using it within a method would throw a `NameError` before the fix.
+For example, importing a module and then using it within a method would throw a `NameError` before the fix. Huge thanks to Joe Hultgren for providing this fix. 
 
 # v1.2.0
 **2020-Feb-11**
