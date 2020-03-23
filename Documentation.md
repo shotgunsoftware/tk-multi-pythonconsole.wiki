@@ -41,9 +41,9 @@ numbers, highlights the cursor's current line, and does some basic syntax
 highlighting. The console attempts to use the palette of the DCC to give it an
 integrated look and feel.
 
-Block intending and unindenting is supported. Select one or more lines and press tab to indent by four spaces or `shift + tab` to unindent by four spaces. It tries to keep the indentation in blocks of four so it will indent/unindent to the nearest whole block of four spaces.
+Block indenting and unindenting is supported. Select one or more lines and press `tab` to indent by four spaces or `shift + tab` to unindent by four spaces. It tries to keep the indentation in blocks of four so it will indent/unindent to the nearest whole block of four spaces.
 
-Block commenting and uncommenting is also supported. Select one or more lines and press `cmd + /` on Mac, `ctrl + /` for Windows and Linux. It will if any of the selected line don't have a `#` at the start it will add one to all selected lines. If all the lines do have one, then it will remove them.
+Block commenting and uncommenting is also supported. Select one or more lines and press `cmd + /` on Mac, `ctrl + /` for Windows and Linux. If any of the selected lines don't have a `#` at the start it will add one to all selected lines. If all the lines do have a `#`, then it will remove them.
 
 ### Output
 
