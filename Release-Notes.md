@@ -4,6 +4,19 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.2.2
+**2020-Mar-24**
+
+New features:
+
+**Details:**
+
+- Adds block indenting and unindenting. You can select multiple and press `tab` or `shift + tab` to indent and unindent the selected lines without removing the contents.
+- Adds block commenting and uncommenting. You can select multiple lines and press `cmd + /` on Mac, or `ctrl + /` on Linux to add or remove `#` characters from the start of each line. If at least one of the selected lines doesn't start with a `#` then it will comment the selection, otherwise if all selected lines have a `#` it will uncomment the lines.
+- Pressing return on a line will start the next line at the same level of indentation, unless you are pressing return after a `:` character, in which case it will indent the next line by an additional four spaces.
+- Saving a script now defaults to a `.py` extension.
+- The selected line highlight has been now toned down a little and the comments brightened a little to make the text more readable.
+
 # v1.2.1
 **2020-Feb-13**
 
