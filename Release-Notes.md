@@ -4,6 +4,12 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.2.4
+**2020-Sep-27**
+
+Fixes a crash in RV when an exception is thrown in the python console. Updates the colour scheme to fixed colour values to keep the look consistent across DCCs.
+
+
 # v1.2.3
 **2020-May-19**
 
