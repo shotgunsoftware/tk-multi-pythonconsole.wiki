@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.2.5
+**2020-Nov-19**
+
+Fixes an issue with the stack trace not being displayed when the executed code errors in the Python console. This only occurred when running the Python console outside of a Shotgun Engine.
+
 # v1.2.4
 **2020-Sep-27**
 
