@@ -4,6 +4,9 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.3.0
+Rebranded to ShotGrid
+
 # v1.2.5
 **2020-Nov-19**
 
