@@ -11,7 +11,7 @@ Add support for PySide6.
 
 **Details:**
 
-* Add support for PySide6
+* Add handling for QRegExp/QRegularExpression for PySide6 support
 * Update Developer doc links
 * Update UI automation and build script improvements
 
