@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.4.0
+**2024-Mar-26**
+
+Rebranding component for Flow Production Tracking
+
 # v1.3.2
 **2023-Oct-26**
 
