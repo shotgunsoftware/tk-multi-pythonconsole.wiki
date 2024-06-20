@@ -4,6 +4,11 @@ and include all bugs we have fixed, features we have added and things that may
 have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
+# v1.4.1
+**2024-Jun-20**
+
+PySide and Qt4 code cleanup
+
 # v1.4.0
 **2024-Mar-26**
 
