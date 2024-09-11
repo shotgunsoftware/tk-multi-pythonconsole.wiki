@@ -7,7 +7,7 @@ to contact our support team!
 # v1.4.2
 **2024-Sep-9**
 
-New build resources yml
+New build resources YML
 
 # v1.4.1
 **2024-Jun-20**
