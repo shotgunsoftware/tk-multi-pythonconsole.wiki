@@ -5,7 +5,7 @@ have changed. If you have questions about a particular release, don't hesitate
 to contact our support team!
 
 # v1.4.3
-**2024-Sep-9**
+**2025-Feb-6**
 
 Removed Python 2 code.
 
